@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy David 👋
 
-<!--
-**Davidgp09/Davidgp09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Mobile enfocado en crear soluciones multiplataforma de alto rendimiento con **Flutter**. Me apasiona el aprendizaje constante y la arquitectura limpia.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Framework:** Flutter & Dart.
+- **State Management:** BLoC, Riverpod.
+- **Backend & BaaS:** Firebase, Supabase, PocketBase.
+- **Herramientas:** Git, Clean Architecture, REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mí
+- 📱 Especializado en desarrollo mobile multiplataforma.
+- 🔍 Siempre explorando nuevas tecnologías y patrones de diseño.
+- 💡 Enfocado en escribir código mantenible y escalable.
+
+---
+### 📬 Contacto & Redes
+- 💼 **LinkedIn:** [linkedin.com/in/julio-david-grajales-paredes](https://www.linkedin.com/in/julio-david-grajales-paredes/overlay/contact-info/)
+- 📧 **Email:** [juliograjalesparedes127@gmail.com](mailto:juliograjalesparedes127@gmail.com)
